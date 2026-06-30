@@ -1,0 +1,32 @@
+# IDE and OS files
+.vs/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Build outputs
+bin/
+obj/
+out/
+dist/
+build/
+coverage/
+
+# Node / Angular
+node_modules/
+.angular/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Logs
+*.log
+
+# Local user settings
+*.user
+*.suo
